@@ -13,9 +13,6 @@ ssh.zip
 ### 配置 ssh config
 code ~/.ssh/config
 ```
-Host code.aliyun.com
-IdentityFile ~/.ssh/id_rsa_new
-```
 
 ### clone 下面代码
 ```
